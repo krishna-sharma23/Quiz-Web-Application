@@ -202,6 +202,3 @@ Contributions and suggestions are welcome.
    ```
 5. Open a pull request.
 
-## 📄 License
-
-License information will be added here.
