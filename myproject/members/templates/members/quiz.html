@@ -1,0 +1,40 @@
+{% load static %}
+{% csrf_token %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'members/quiz.css' %}">
+    <title>Quiz - Challenge Yourself</title>
+</head>
+<body>
+    <div id="message">
+        <h1 id="BOL">Best Of Luck!</h1>
+    </div>
+
+    <div id="startScreen" class="start-screen">
+        <div class="start-card">
+            <h2>Ready to Start?</h2>
+            <p>Click the button below to enter fullscreen mode and begin the quiz timer.</p>
+            <button id="StartQuizButton" type="button">Start Quiz</button>
+        </div>
+    </div>
+
+    <header id="quizHeader" class="hidden">
+        <h1>Quiz Challenge</h1>
+        <div id="timerContainer">
+            Time Left: <span id="timer">00:00</span>
+        </div>
+    </header>
+
+    <main id="quizMain" class="quiz-main hidden">
+        <div id="Question_container"></div>
+        <div class="Submit">
+            <button id="Submit">SUBMIT QUIZ</button>
+        </div>
+    </main>
+
+    <script src="{% static 'members/quiz.js' %}"></script>
+</body>
+</html>
