@@ -77,13 +77,7 @@ source venv/bin/activate
 
 ### 3. Install dependencies
 
-If the repository includes a `requirements.txt` file:
-
-```bash
-pip install -r requirements.txt
-```
-
-Otherwise, install the common packages and any others imported by the project:
+install the common packages and any others imported by the project:
 
 ```bash
 pip install django mysqlclient python-dotenv requests
@@ -92,12 +86,12 @@ pip install django mysqlclient python-dotenv requests
 ### 4. Create the MySQL database
 
 ```sql
-CREATE DATABASE quiz_db CHARACTER SET utf8mb4;
+CREATE DATABASE "db_name" CHARACTER SET utf8mb4;
 ```
 
 ## 🔒 Environment Variables
 
-Create a `.env.example` file with placeholder values:
+Create a `.env` file with placeholder values:
 
 ```env
 SECRET_KEY=your_django_secret_key
@@ -109,21 +103,7 @@ DB_PASSWORD=your_database_password
 DB_HOST=localhost
 DB_PORT=3306
 
-OPENROUTER_API_KEY=your_openrouter_api_key
-```
-
-Copy it to a new file named `.env` in the location where `settings.py` loads it, then add your own values.
-
-Windows (Command Prompt):
-
-```bash
-copy .env.example .env
-```
-
-macOS / Linux:
-
-```bash
-cp .env.example .env
+API_KEY=your_openrouter_api_key
 ```
 
 > ⚠️ Never commit your `.env` file. Add it to `.gitignore`. The variable names above must match those used in the project's code.
